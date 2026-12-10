@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it using these metadata."
+title: "Code and data for the Acinetobacter baumannii Asia genomes study"
+type: software
+authors:
+  - family-names: "Sarkar"
+    given-names: "Indrani"
+    affiliation: "Multidisciplinary Research Unit (MRU-CoRE), All India Institute of Medical Sciences (AIIMS) Rishikesh, India"
+  - family-names: "Das"
+    given-names: "Prasenjit"
+    affiliation: "Department of Medical Oncology and Haematology, All India Institute of Medical Sciences (AIIMS) Rishikesh, India"
+  - family-names: "Chattopadhyay"
+    given-names: "Debarati"
+    affiliation: "Department of Burns and Plastic Surgery, All India Institute of Medical Sciences (AIIMS) Rishikesh, India"
+  - family-names: "Nath"
+    given-names: "Uttam Kumar"
+    affiliation: "Department of Medical Oncology and Haematology, All India Institute of Medical Sciences (AIIMS) Rishikesh, India"
+repository-code: "https://github.com/[account]/abaumannii_asia-genomics"
+license: MIT
+version: "[1.0.0]"
+date-released: "[YYYY-MM-DD]"
+abstract: "Analysis scripts, input tables and expected results for the study of 549 Acinetobacter baumannii genomes from Asia."

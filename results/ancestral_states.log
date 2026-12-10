@@ -1,0 +1,24 @@
+{'trait': 'OXA-23', 'root_assumption': 'flat', 'gain_rate_per_yr': np.float64(0.0348), 'loss_rate_per_yr': np.float64(0.0011), 'logL': np.float64(-33.6763), 'gains_mean': np.float64(11.582), 'gains_lo': np.float64(8.0), 'gains_hi': np.float64(17.0), 'losses_mean': np.float64(1.976), 'losses_lo': np.float64(0.0), 'losses_hi': np.float64(4.0)}
+{'trait': 'OXA-23', 'root_assumption': 'root=0', 'gain_rate_per_yr': np.float64(0.0348), 'loss_rate_per_yr': np.float64(0.0011), 'logL': np.float64(-32.9865), 'gains_mean': np.float64(11.832), 'gains_lo': np.float64(8.0), 'gains_hi': np.float64(17.0), 'losses_mean': np.float64(1.982), 'losses_lo': np.float64(0.0), 'losses_hi': np.float64(4.0)}
+{'trait': 'OXA-23', 'root_assumption': 'root=1', 'gain_rate_per_yr': np.float64(0.0091), 'loss_rate_per_yr': np.float64(0.0043), 'logL': np.float64(-34.0919), 'gains_mean': np.float64(1.558), 'gains_lo': np.float64(0.0), 'gains_hi': np.float64(3.0), 'losses_mean': np.float64(8.286), 'losses_lo': np.float64(7.0), 'losses_hi': np.float64(10.0)}
+{'trait': 'NDM', 'root_assumption': 'flat', 'gain_rate_per_yr': np.float64(0.0025), 'loss_rate_per_yr': np.float64(0.0), 'logL': np.float64(-29.2543), 'gains_mean': np.float64(5.03), 'gains_lo': np.float64(5.0), 'gains_hi': np.float64(6.0), 'losses_mean': np.float64(0.0), 'losses_lo': np.float64(0.0), 'losses_hi': np.float64(0.0)}
+{'trait': 'NDM', 'root_assumption': 'root=0', 'gain_rate_per_yr': np.float64(0.0025), 'loss_rate_per_yr': np.float64(0.0), 'logL': np.float64(-28.5611), 'gains_mean': np.float64(5.03), 'gains_lo': np.float64(5.0), 'gains_hi': np.float64(6.0), 'losses_mean': np.float64(0.0), 'losses_lo': np.float64(0.0), 'losses_hi': np.float64(0.0)}
+{'trait': 'NDM', 'root_assumption': 'root=1', 'gain_rate_per_yr': np.float64(0.003), 'loss_rate_per_yr': np.float64(0.0401), 'logL': np.float64(-30.9914), 'gains_mean': np.float64(6.102), 'gains_lo': np.float64(5.0), 'gains_hi': np.float64(9.0), 'losses_mean': np.float64(4.51), 'losses_lo': np.float64(2.0), 'losses_hi': np.float64(9.0)}
+{'trait': 'OXA-24/40', 'root_assumption': 'flat', 'gain_rate_per_yr': np.float64(0.0041), 'loss_rate_per_yr': np.float64(0.0), 'logL': np.float64(-33.7654), 'gains_mean': np.float64(8.028), 'gains_lo': np.float64(8.0), 'gains_hi': np.float64(8.524999999999977), 'losses_mean': np.float64(0.0), 'losses_lo': np.float64(0.0), 'losses_hi': np.float64(0.0)}
+{'trait': 'OXA-24/40', 'root_assumption': 'root=0', 'gain_rate_per_yr': np.float64(0.0041), 'loss_rate_per_yr': np.float64(0.0), 'logL': np.float64(-33.0722), 'gains_mean': np.float64(8.028), 'gains_lo': np.float64(8.0), 'gains_hi': np.float64(8.524999999999977), 'losses_mean': np.float64(0.0), 'losses_lo': np.float64(0.0), 'losses_hi': np.float64(0.0)}
+{'trait': 'OXA-24/40', 'root_assumption': 'root=1', 'gain_rate_per_yr': np.float64(0.0038), 'loss_rate_per_yr': np.float64(0.0102), 'logL': np.float64(-34.7098), 'gains_mean': np.float64(7.336), 'gains_lo': np.float64(7.0), 'gains_hi': np.float64(9.0), 'losses_mean': np.float64(1.718), 'losses_lo': np.float64(1.0), 'losses_hi': np.float64(4.0)}
+           country  n_tips  introductions_in_mean  in_lo  in_hi  exports_out_mean
+             China      44                   8.44   5.00  13.00             11.20
+       South Korea      34                   5.74   2.00   9.00              8.20
+             India      30                   6.77   4.98  10.00             16.63
+            Turkey      28                  10.54   8.00  14.00              5.34
+      Saudi Arabia      22                  11.82   9.00  15.00              6.44
+          Thailand      21                   4.44   3.00   7.00             12.78
+          Pakistan      14                   9.25   8.00  12.00              3.08
+         Singapore      14                   4.14   2.00   7.00              9.95
+           Myanmar      10                   3.26   2.00   6.00              2.06
+           Vietnam       8                   3.36   2.00   5.03              2.26
+             Nepal       5                   6.20   5.00   9.00              2.99
+            Israel       5                   3.28   2.00   6.00              2.67
+Other (<5 genomes)      15                  11.64  10.00  14.00              5.28
+equal-rates q per year 0.0035 logL -336.379

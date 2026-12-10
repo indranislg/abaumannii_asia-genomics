@@ -1,0 +1,14 @@
+country,n_tips,introductions_in_mean,in_lo,in_hi,exports_out_mean
+China,44,8.44,5.0,13.0,11.2
+South Korea,34,5.74,2.0,9.0,8.2
+India,30,6.77,4.98,10.0,16.63
+Turkey,28,10.54,8.0,14.0,5.34
+Saudi Arabia,22,11.82,9.0,15.0,6.44
+Thailand,21,4.44,3.0,7.0,12.78
+Pakistan,14,9.25,8.0,12.0,3.08
+Singapore,14,4.14,2.0,7.0,9.95
+Myanmar,10,3.26,2.0,6.0,2.06
+Vietnam,8,3.36,2.0,5.03,2.26
+Nepal,5,6.2,5.0,9.0,2.99
+Israel,5,3.28,2.0,6.0,2.67
+Other (<5 genomes),15,11.64,10.0,14.0,5.28

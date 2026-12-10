@@ -1,0 +1,52 @@
+group,n,feature,n_positive,prevalence_pct
+All,549,OXA23,421,76.7
+All,549,OXA24/40,29,5.3
+All,549,OXA58,13,2.4
+All,549,OXA235,1,0.2
+All,549,NDM,54,9.8
+All,549,other_carb,4,0.7
+All,549,carb,455,82.9
+All,549,rifampicin,71,12.9
+All,549,phenicol,186,33.9
+All,549,aminoglycoside,444,80.9
+All,549,ADC,544,99.1
+All,549,narrow_bla,171,31.1
+All,549,ESBL,90,16.4
+All,549,trimethoprim,35,6.4
+All,549,macrolide,342,62.3
+All,549,sulfonamide,382,69.6
+All,549,tetracycline,330,60.1
+ST2,250,OXA23,235,94.0
+ST2,250,OXA24/40,15,6.0
+ST2,250,OXA58,0,0.0
+ST2,250,OXA235,0,0.0
+ST2,250,NDM,14,5.6
+ST2,250,other_carb,1,0.4
+ST2,250,carb,246,98.4
+ST2,250,rifampicin,19,7.6
+ST2,250,phenicol,101,40.4
+ST2,250,aminoglycoside,249,99.6
+ST2,250,ADC,250,100.0
+ST2,250,narrow_bla,126,50.4
+ST2,250,ESBL,19,7.6
+ST2,250,trimethoprim,2,0.8
+ST2,250,macrolide,220,88.0
+ST2,250,sulfonamide,199,79.6
+ST2,250,tetracycline,205,82.0
+Other STs,299,OXA23,186,62.2
+Other STs,299,OXA24/40,14,4.7
+Other STs,299,OXA58,13,4.3
+Other STs,299,OXA235,1,0.3
+Other STs,299,NDM,40,13.4
+Other STs,299,other_carb,3,1.0
+Other STs,299,carb,209,69.9
+Other STs,299,rifampicin,52,17.4
+Other STs,299,phenicol,85,28.4
+Other STs,299,aminoglycoside,195,65.2
+Other STs,299,ADC,294,98.3
+Other STs,299,narrow_bla,45,15.1
+Other STs,299,ESBL,71,23.7
+Other STs,299,trimethoprim,33,11.0
+Other STs,299,macrolide,122,40.8
+Other STs,299,sulfonamide,183,61.2
+Other STs,299,tetracycline,125,41.8

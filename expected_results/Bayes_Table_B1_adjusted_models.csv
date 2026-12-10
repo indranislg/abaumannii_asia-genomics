@@ -1,0 +1,25 @@
+outcome,trait,OR,OR_lo,OR_hi,excl,robust
+carb,T6SS cluster,7.666,2.829,22.257,True,True
+carb,HemO cluster,11.454,4.419,34.036,True,True
+carb,Csu fimbriae,0.633,0.154,2.361,False,False
+carb,Bap,2.704,0.765,9.792,False,False
+carb,BauA (acinetobactin receptor),22.687,6.105,89.164,True,True
+carb,PilA (type IV pilus),11.907,3.009,48.244,True,True
+carb,Ata,0.328,0.071,1.366,False,False
+carb,CpaA,0.755,0.192,3.157,False,False
+carb,Quorum sensing (abaI/abaR),3.594,1.244,10.178,True,True
+carb,Pseudaminic acid pathway (pse),0.974,0.236,4.289,False,False
+carb,tviB (capsule),1.533,0.545,4.585,False,False
+carb,"T6SS effectors (tse1–4, any)",0.784,0.2,3.065,False,False
+OXA23,T6SS cluster,4.27,1.608,11.117,True,True
+OXA23,HemO cluster,14.464,6.276,34.467,True,True
+OXA23,Csu fimbriae,0.719,0.194,2.286,False,False
+OXA23,Bap,3.262,0.897,12.221,False,False
+OXA23,BauA (acinetobactin receptor),26.451,7.476,100.068,True,True
+OXA23,PilA (type IV pilus),5.042,1.315,18.62,True,False
+OXA23,Ata,0.178,0.034,0.863,True,False
+OXA23,CpaA,0.219,0.049,1.039,False,False
+OXA23,Quorum sensing (abaI/abaR),1.13,0.393,2.894,False,False
+OXA23,Pseudaminic acid pathway (pse),0.379,0.139,1.093,False,False
+OXA23,tviB (capsule),0.679,0.292,1.511,False,False
+OXA23,"T6SS effectors (tse1–4, any)",0.586,0.147,2.383,False,False
